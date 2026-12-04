@@ -1,7 +1,38 @@
-<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-<path android:fillColor="#07152F" android:pathData="M0,0h108v108h-108z"/>
-<path android:fillColor="#123B68" android:pathData="M54,9 L91,23 L88,57 C85,78 70,93 54,100 C38,93 23,78 20,57 L17,23 Z"/>
-<path android:fillColor="#38BDF8" android:pathData="M54,17 L83,28 L80,56 C78,73 66,85 54,92 C42,85 30,73 28,56 L25,28 Z"/>
-<path android:fillColor="#08213D" android:pathData="M54,26 L74,34 L72,55 C70,67 62,76 54,81 C46,76 38,67 36,55 L34,34 Z"/>
-<path android:fillColor="#FFFFFF" android:pathData="M48,51 L54,57 L67,43 L72,48 L54,67 L43,56 Z"/>
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#061329" android:pathData="M0,0h108v108h-108z"/>
+    <path android:fillColor="#0C2A50" android:pathData="M54,5 C82,5 102,25 102,53 C102,81 82,103 54,103 C26,103 6,81 6,53 C6,25 26,5 54,5Z"/>
+    <path android:fillColor="#0A1D38" android:strokeColor="#1679B8" android:strokeWidth="1.7" android:pathData="M54,9 C79,9 98,27 98,53 C98,78 79,99 54,99 C29,99 10,78 10,53 C10,27 29,9 54,9Z"/>
+
+    <!-- Sri Lanka silhouette -->
+    <path android:fillColor="#F7C843" android:pathData="M19,14 L24,17 L26,22 L24,26 L25,30 L22,34 L20,31 L18,27 L17,22 L18,18 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.55" android:pathData="M20,18 L22,21 L21,25 L23,28 L21,31 L19,26 L19,21 Z"/>
+
+    <!-- Sri Lankan flag mark -->
+    <path android:fillColor="#F4C542" android:pathData="M76,12h21v15h-21z"/>
+    <path android:fillColor="#006A4E" android:pathData="M77.5,13.5h4.8v12h-4.8z"/>
+    <path android:fillColor="#FF8C1A" android:pathData="M82.3,13.5h4.8v12h-4.8z"/>
+    <path android:fillColor="#8D153A" android:pathData="M87.1,13.5h8.4v12h-8.4z"/>
+    <path android:fillColor="#F7D34A" android:pathData="M89.5,18.5 L91,16.8 L91.5,20 L93.2,21 L90.8,22 L90.2,24 L89.2,21.5 L88,20.2 Z"/>
+
+    <!-- Hooded cyber guardian -->
+    <path android:fillColor="#102C55" android:strokeColor="#2BBEFA" android:strokeWidth="1.5"
+        android:pathData="M23,51 C22,27 35,17 54,16 C73,17 86,27 85,51 L91,70 C78,65 68,62 54,62 C40,62 30,65 17,70 Z"/>
+    <path android:fillColor="#06152C" android:pathData="M35,43 C35,30 43,24 54,24 C65,24 73,30 73,43 L68,56 L54,61 L40,56 Z"/>
+    <path android:fillColor="#36D8FF" android:pathData="M39,43 L51,46 L44,49 Z"/>
+    <path android:fillColor="#36D8FF" android:pathData="M69,43 L57,46 L64,49 Z"/>
+
+    <!-- Shield -->
+    <path android:fillColor="#062346" android:strokeColor="#5AD7FF" android:strokeWidth="2.8"
+        android:pathData="M54,39 L84,49 L81,72 C79,84 68,93 54,100 C40,93 29,84 27,72 L24,49 Z"/>
+    <path android:fillColor="#0C4C83" android:pathData="M54,44 L78,52 L75,71 C73,81 65,88 54,94 C43,88 35,81 33,71 L30,52 Z"/>
+    <path android:fillColor="#0A2D53" android:pathData="M54,49 L73,55 L71,71 C69,79 63,85 54,90 C45,85 39,79 37,71 L35,55 Z"/>
+
+    <!-- Lock -->
+    <path android:fillColor="#D9F5FF" android:pathData="M46,64 L46,58 C46,53 49.5,49 54,49 C58.5,49 62,53 62,58 L62,64 L58,64 L58,58 C58,55.5 56.3,53.5 54,53.5 C51.7,53.5 50,55.5 50,58 L50,64 Z"/>
+    <path android:fillColor="#F4FBFF" android:pathData="M43,62h22c2,0 3,1 3,3v13c0,2 -1,3 -3,3h-22c-2,0 -3,-1 -3,-3v-13c0,-2 1,-3 3,-3z"/>
+    <path android:fillColor="#0A3A65" android:pathData="M54,67a3.2,3.2 0,1 0,0.1 0 M52.5,70h3l1,6h-5z"/>
+    <path android:fillColor="#F7D34A" android:pathData="M49,83 L53,87 L62,77 L65,80 L53,92 L46,86 Z"/>
 </vector>
